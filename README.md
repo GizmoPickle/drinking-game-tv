@@ -2,7 +2,7 @@
 
 Shows your drinking-game rules on the TV, in time with whatever you are watching. You pick the rules on your phone.
 
-**[Download the newest version](https://raw.githubusercontent.com/GizmoPickle/drinking-game-tv/main/drinking-game-10.apk)**
+**[Download the newest version](https://raw.githubusercontent.com/GizmoPickle/drinking-game-tv/main/drinking-game-11.apk)**
 
 ## Install
 
@@ -14,7 +14,7 @@ You need an Android TV or Google TV (Android 9 or later) and a computer on the s
 3. On the computer, in the folder with the download:
 
 ```
-adb install -r drinking-game-10.apk
+adb install -r drinking-game-11.apk
 adb shell appops set au.drinkinggame.tv SYSTEM_ALERT_WINDOW allow
 adb shell appops set au.drinkinggame.tv REQUEST_INSTALL_PACKAGES allow
 adb shell cmd notification allow_listener au.drinkinggame.tv/au.drinkinggame.tv.SessionAccessService
